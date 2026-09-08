@@ -16,7 +16,6 @@ This repository contains the complete summer internship submission for the inter
 | **Role** | Full Stack Developer with AI & Internal Tools Developer |
 | **Duration** | 28 May 2026 – 28 July 2026 (2 months) |
 | **Mode** | Remote |
-| **Organization Contact** | Dr. Mohammad Tariq |
 | **Faculty Mentor** | Mr. Hilal Shah, IILM University |
 
 During the internship, I contributed primarily to building the platform's **Admin Panel** (UI, backend APIs, and supporting functions) and worked on AI integration (NVIDIA APIs, Google Gemini APIs), using React, Next.js, Node.js, and Firestore DB, with both frontend and backend hosted on AWS.
